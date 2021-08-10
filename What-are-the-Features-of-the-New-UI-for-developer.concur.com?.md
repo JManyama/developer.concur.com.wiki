@@ -4,7 +4,7 @@ Here you will find the new features added to the developer.concur.com user inter
 ### Detailed Overview
 The new API Explorer section allows users to:
 * View API documentation in a new 3 panel layout
-* More clearly read the API Models and Schemas
+* More clearly read the API Parameters, Responses and Schemas
 * Copy sample API requests in 6 different programming languages
 
 
