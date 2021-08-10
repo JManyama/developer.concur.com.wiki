@@ -1,4 +1,4 @@
-# Summary
+### Summary
 
  Installation of Slate based on your Operating system can be found here: https://github.com/slatedocs/slate 
 
