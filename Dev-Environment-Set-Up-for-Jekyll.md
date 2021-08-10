@@ -31,6 +31,8 @@ The steps below will specifically detail how to set up Jekyll on your local mach
 
 9. Next, run the command **gem install Jekyll bundler**. This will install both *Jekyll* and *Bundler* for you as shown below:
 
+![Jekyll Bundler](https://github.com/JManyama/developer.concur.com/blob/preview/wiki_images/dev_center_gem_install_jekyll_bundler.jpg)
+
 
 
 
